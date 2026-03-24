@@ -1,0 +1,136 @@
+/* --- 1. Global Layout & Theme --- */
+html, body, #root, .App {
+  background-color: #05080a !important; /* Deep Dark Theme */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+  color: #ffffff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-image: url('');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Keeps image from scrolling */
+  background-repeat: no-repeat;
+  color: #ffffff;
+}
+
+/* Cinematic Background Grid */
+.App {
+  background: transparent !important;
+}
+.navbar {
+  background: rgba(5, 8, 10, 0.6) !important; /* Semi-transparent dark */
+  backdrop-filter: blur(10px); /* Adds a high-end frosted glass effect */
+  border-bottom: 1px solid rgba(0, 242, 254, 0.1) !important;
+}
+/* --- 2. Task Card Component --- */
+.hustle-card {
+  background: rgba(13, 17, 23, 0.85) !important; /* Slightly darker glass */
+  backdrop-filter: blur(8px); /* Blurs the circuits behind the card */
+  border: 1px solid rgba(0, 242, 254, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+.hustle-card:hover {
+  transform: translateY(-5px);
+  border-color: #00f2fe;
+  box-shadow: 0 10px 30px rgba(0, 242, 254, 0.15);
+}
+
+.hustle-card-thumbnail {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+}
+/* Prevent cards from stretching too tall */
+.hustle-card {
+  max-width: 400px; 
+  margin: 0 auto;   
+}
+
+.hustle-video-img {
+  height: 140px !important;
+  width: 100%;
+  object-fit: cover;
+}
+
+.hustle-card-body {
+  padding: 12px !important;
+}
+
+.payout {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2ecc71; 
+}
+
+/* --- 3. User Stats & Wallet --- */
+.stats-panel {
+  background: #0d1117;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.border-wallet { border-bottom: 3px solid #2ecc71; }
+.border-rank { border-bottom: 3px solid #00f2fe; }
+.border-missions { border-bottom: 3px solid #e74c3c; }
+
+/* --- 4. Mission Modal --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-box {
+  background: #0d1117;
+  border: 1px solid #00f2fe;
+  border-radius: 20px;
+  padding: 25px;
+  max-width: 650px;
+  width: 95%;
+}
+
+/* --- 5. Buttons & Actions --- */
+.hustle-btn {
+  background: transparent;
+  border: 1px solid #00f2fe;
+  color: #00f2fe;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hustle-btn:hover {
+  background: #00f2fe;
+  color: #000;
+}
+
+.btn-claim {
+  background: #2ecc71;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  width: 100%;
+  font-weight: bold;
+}
+
+.btn-claim:disabled {
+  background: #333;
+  opacity: 0.5;
+}
